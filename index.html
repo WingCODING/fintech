@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Protótipo da tela de ativos e investimentos da Fintech.">
+  <title>Fintech | Investimentos</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="page flex min-h-screen flex-col font-sans font-light italic">
+  <div class="grow">
+    <header class="mx-auto flex w-full max-w-[90rem] flex-col gap-4 px-4 pt-5 sm:px-8 lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:items-center lg:pt-8 lg:pr-[11.2%] lg:pl-[3.1%]">
+      <p class="text-[clamp(2.25rem,4.5vw,4rem)] leading-none tracking-tight text-white">Fintech</p>
+
+      <div class="flex min-w-0 flex-col gap-3 sm:flex-row sm:items-center lg:gap-10">
+        <nav aria-label="Categorias financeiras" class="category-bar grid grid-cols-3 gap-1.5 rounded-full p-1.5 sm:flex-1 sm:gap-3 sm:px-4">
+          <button type="button" aria-disabled="true" class="pill pill-hover min-h-10 rounded-full px-2 text-sm sm:text-base lg:text-lg">Receita</button>
+          <button type="button" aria-disabled="true" class="pill pill-hover min-h-10 rounded-full px-2 text-sm sm:text-base lg:text-lg">Despesas</button>
+          <span aria-current="page" class="pill pill-hover grid min-h-10 place-items-center rounded-full px-2 text-sm sm:text-base lg:text-lg">Ativos</span>
+        </nav>
+        <h1 id="titulo" class="pill pill-hover rounded-full px-5 py-2 text-center text-base lg:min-w-[13rem] lg:text-lg">Investimentos</h1>
+      </div>
+    </header>
+
+    <main aria-labelledby="titulo" class="panel mx-auto mt-6 mb-12 w-[calc(100%_-_2rem)] max-w-[70rem] rounded-[1.75rem] px-4 pt-5 pb-8 sm:w-[calc(100%_-_4rem)] sm:rounded-[2.75rem] sm:px-8 lg:mt-8 lg:mb-20 lg:w-[77.6%] lg:px-[6.1%] lg:pb-11">
+      <fieldset aria-label="Dados do investimento" class="grid min-w-0 grid-cols-1 gap-x-2.5 gap-y-3 sm:grid-cols-[2fr_1fr]">
+        <div class="min-w-0">
+          <label for="ativo" class="mb-1 block px-5 text-base lg:px-9 lg:text-xl">Ativo</label>
+          <input id="ativo" name="ativo" type="text" value="S&amp;P 500 Index Fund." class="pill field w-full rounded-full px-4 text-center text-lg sm:text-xl lg:text-[clamp(1.35rem,2.25vw,2rem)]">
+        </div>
+
+        <div class="min-w-0">
+          <label for="valor" class="mb-1 block px-5 text-base lg:px-9 lg:text-xl">Valor</label>
+          <input id="valor" name="valor" type="text" inputmode="decimal" value="$800.00" aria-describedby="moeda" class="pill field w-full rounded-full px-4 text-center text-lg tabular-nums sm:text-2xl lg:text-[clamp(1.5rem,2.7vw,2.5rem)]">
+          <span id="moeda" class="sr-only">Valor em dólares dos Estados Unidos</span>
+        </div>
+
+        <button type="button" aria-disabled="true" class="pill pill-hover field justify-self-start rounded-full px-6 text-lg sm:col-span-2 lg:px-10 lg:text-[clamp(1.25rem,2.25vw,2rem)]">Adicionar</button>
+      </fieldset>
+
+      <section aria-labelledby="listados" class="mx-auto mt-8 max-w-[43.5rem] lg:mt-12">
+        <h2 id="listados" class="mb-1 px-4 text-lg leading-tight font-thin sm:px-8 sm:text-xl lg:px-[10%] lg:text-[clamp(1.35rem,2.25vw,2rem)]">Investimentos listados</h2>
+        <ul class="grid gap-3">
+          <li class="pill grid grid-cols-[1fr_auto] items-center rounded-full text-base sm:text-xl lg:text-[clamp(1.35rem,2.25vw,2rem)]">
+            <span class="px-4 sm:px-8">IBOVA11</span>
+            <span class="amount grid min-h-14 min-w-[7.5rem] place-items-center rounded-full px-3 tabular-nums sm:min-w-[10rem] lg:min-h-[clamp(4rem,6.5vw,5.8rem)] lg:min-w-[15.5rem]">$3,500.00</span>
+          </li>
+          <li class="pill grid grid-cols-[1fr_auto] items-center rounded-full text-base sm:text-xl lg:text-[clamp(1.35rem,2.25vw,2rem)]">
+            <span class="px-4 sm:px-8">SAPR4</span>
+            <span class="amount grid min-h-14 min-w-[7.5rem] place-items-center rounded-full px-3 tabular-nums sm:min-w-[10rem] lg:min-h-[clamp(4rem,6.5vw,5.8rem)] lg:min-w-[15.5rem]">$3,500.00</span>
+          </li>
+        </ul>
+      </section>
+
+      <div class="mt-8 flex justify-center lg:mt-16">
+        <button type="button" aria-disabled="true" class="pill pill-hover min-h-12 rounded-full px-8 text-lg lg:min-h-[4.8rem] lg:px-11 lg:text-3xl">Próximo</button>
+      </div>
+    </main>
+  </div>
+
+  <div aria-hidden="true" class="footer-band h-7 shrink-0 sm:h-12 lg:h-[4.8rem]"></div>
+</body>
+</html>
